@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Datasets and local data
+data/
+datasets/
+fer2013/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+.DS_Store
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.ckpt
+
+# macOS
+.AppleDouble
+.LSOverride
+._*
